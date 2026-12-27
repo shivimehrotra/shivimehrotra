@@ -1,6 +1,6 @@
 ## Hi, I'm Shivi
 
-Decision Analytics Associate at ZS Associates in Bengaluru. I work on a GenAI platform that reviews regulated pharmaceutical content, and I focus on making models reliable: knowing when a prediction can be trusted and when a case should go to a person, and measuring that honestly. Before ZS I was a software developer at Accenture, and I hold a B.Tech (Hons.) in Computer Science from JIIT Noida. I'm applying to MS programs in Computer Science to take this further.
+Decision Analytics Associate at ZS Associates in Bengaluru. I work on a GenAI platform that reviews regulated pharmaceutical content, and I focus on making models reliable: knowing when a prediction can be trusted and when a case should go to a person, and measuring that honestly. Before ZS I was a software developer at Accenture, and I hold a B.Tech (Hons.) in Computer Science from JIIT Noida.
 
 ### What I build at ZS Associates
 - A GenAI platform that reviews medical, legal and regulatory pharmaceutical content, with RAG pipelines on LangGraph across a 150K+ document repository.
